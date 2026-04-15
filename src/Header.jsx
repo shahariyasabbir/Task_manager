@@ -1,4 +1,4 @@
-import LWSLogo from './assets/lws-logo-en.svg';
+import LWSLogo from './assets/image.png';
 
 export default function Header() {
     return (
